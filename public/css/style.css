@@ -1,0 +1,558 @@
+/* ===================================
+   GOOGLE FONT
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===================================
+   ROOT VARIABLES
+=================================== */
+
+:root{
+    --primary:#3b82f6;
+    --secondary:#2563eb;
+    --dark:#0f172a;
+    --light:#ffffff;
+    --glass:rgba(255,255,255,0.12);
+    --border:rgba(255,255,255,0.15);
+    --text:#ffffff;
+    --shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+/* ===================================
+   GLOBAL RESET
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    color:#ffffff;
+    overflow-x:hidden;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* ===================================
+   FORCE ALL TEXT WHITE
+=================================== */
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+a,
+small,
+strong,
+label,
+li,
+td,
+th,
+.card-title,
+.card-text,
+.form-label,
+.text-muted,
+.text-dark,
+.text-secondary,
+.text-body{
+    color:#ffffff !important;
+}
+
+/* ===================================
+   CUSTOM SCROLLBAR
+=================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(var(--primary),#60a5fa);
+    border-radius:20px;
+}
+
+/* ===================================
+   NAVBAR
+=================================== */
+
+.navbar{
+    background:rgba(15,23,42,.7) !important;
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+    padding:16px 8%;
+}
+
+.navbar-brand{
+    font-size:2rem !important;
+    font-weight:800 !important;
+    color:#fff !important;
+    letter-spacing:1px;
+}
+
+.navbar-nav{
+    gap:10px;
+}
+
+.navbar-nav .nav-link{
+    color:#fff !important;
+    font-weight:600;
+    font-size:1rem;
+    position:relative;
+    padding:10px 18px !important;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    background:rgba(255,255,255,.08);
+    color:#60a5fa !important;
+}
+
+.navbar-toggler{
+    border:none !important;
+    box-shadow:none !important;
+}
+
+/* ===================================
+   HERO SECTION
+=================================== */
+
+.hero{
+    min-height:92vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.hero-glass{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:35px;
+    padding:60px;
+    box-shadow:var(--shadow);
+    animation:fadeUp 1s ease;
+}
+
+.hero-glass h1{
+    font-size:4rem;
+    font-weight:800;
+    margin-bottom:20px;
+    color:#fff;
+}
+
+.hero-glass p{
+    color:#fff;
+    line-height:1.9;
+    font-size:1.1rem;
+}
+
+/* ===================================
+   BUTTONS
+=================================== */
+
+.btn,
+button{
+    border:none !important;
+    border-radius:16px !important;
+    padding:14px 28px !important;
+    font-weight:600 !important;
+    transition:.35s !important;
+}
+
+.btn-primary{
+    background:linear-gradient(to right,var(--secondary),var(--primary)) !important;
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+    color:#fff !important;
+}
+
+.btn-primary:hover{
+    transform:translateY(-4px);
+    box-shadow:0 14px 30px rgba(37,99,235,.5);
+}
+
+.btn-danger{
+    box-shadow:0 10px 25px rgba(239,68,68,.35);
+}
+
+.btn-danger:hover,
+.btn-success:hover,
+.btn-warning:hover,
+.btn-light:hover{
+    transform:translateY(-4px);
+}
+
+/* ===================================
+   FEATURE CARDS
+=================================== */
+
+.feature-card{
+    background:rgba(255,255,255,.1) !important;
+    border:none !important;
+    border-radius:28px !important;
+    overflow:hidden;
+    backdrop-filter:blur(18px);
+    box-shadow:var(--shadow);
+    transition:.4s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+.feature-card img{
+    height:240px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.feature-card:hover img{
+    transform:scale(1.08);
+}
+
+.feature-card .card-body{
+    padding:28px;
+}
+
+.feature-card .card-title{
+    color:#fff;
+    font-weight:700;
+}
+
+.feature-card .card-text{
+    color:#fff;
+    line-height:1.8;
+}
+
+/* ===================================
+   EVENTS PAGE
+=================================== */
+
+.events-section{
+    min-height:100vh;
+    padding:80px 20px;
+}
+
+.event-card{
+    background:rgba(255,255,255,.1) !important;
+    border:none !important;
+    border-radius:28px !important;
+    overflow:hidden;
+    backdrop-filter:blur(18px);
+    box-shadow:var(--shadow);
+    transition:.4s;
+}
+
+.event-card:hover{
+    transform:translateY(-12px);
+}
+
+.event-card img{
+    height:240px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.event-card:hover img{
+    transform:scale(1.08);
+}
+
+.event-card .card-body{
+    padding:28px;
+}
+
+.event-card h3,
+.event-card p{
+    color:#fff;
+}
+
+/* ===================================
+   EVENT DETAILS
+=================================== */
+
+.details-card{
+    background:rgba(255,255,255,.1) !important;
+    border-radius:35px !important;
+    overflow:hidden;
+    backdrop-filter:blur(18px);
+    box-shadow:var(--shadow);
+    transition:.4s;
+}
+
+.details-card:hover{
+    transform:translateY(-8px);
+}
+
+.event-image img{
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.details-card:hover img{
+    transform:scale(1.05);
+}
+
+.event-description{
+    color:#fff;
+    line-height:1.9;
+}
+
+.price-tag{
+    color:#60a5fa;
+    font-weight:800;
+    font-size:2rem;
+}
+
+/* ===================================
+   AUTH PAGES
+=================================== */
+
+.auth-container,
+.add-event-section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 15px;
+}
+
+.auth-card,
+.add-event-card{
+    background:rgba(255,255,255,.1) !important;
+    backdrop-filter:blur(18px);
+    border:none !important;
+    border-radius:30px !important;
+    box-shadow:var(--shadow);
+    transition:.4s;
+    color:#fff;
+}
+
+.auth-card:hover,
+.add-event-card:hover{
+    transform:translateY(-8px);
+}
+
+.custom-input{
+    background:rgba(255,255,255,.1) !important;
+    border:none !important;
+    border-radius:16px !important;
+    color:#fff !important;
+    padding:15px 18px !important;
+    transition:.3s;
+}
+
+.custom-input::placeholder{
+    color:#e5e7eb !important;
+}
+
+.custom-input:focus{
+    background:rgba(255,255,255,.15) !important;
+    box-shadow:0 0 0 4px rgba(59,130,246,.35) !important;
+    color:#fff !important;
+}
+
+/* ===================================
+   DASHBOARD
+=================================== */
+
+.dashboard-section{
+    min-height:100vh;
+    padding:80px 20px;
+}
+
+.dashboard-card{
+    background:rgba(255,255,255,.1) !important;
+    border:none !important;
+    border-radius:30px !important;
+    backdrop-filter:blur(18px);
+    box-shadow:var(--shadow);
+    transition:.4s;
+    color:#fff;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-12px);
+}
+
+.dashboard-icon{
+    font-size:4rem;
+    color:#fff;
+}
+
+/* ===================================
+   BOOKINGS
+=================================== */
+
+.booking-card{
+    background:rgba(255,255,255,.1) !important;
+    border:none !important;
+    border-radius:28px !important;
+    backdrop-filter:blur(18px);
+    box-shadow:var(--shadow);
+    transition:.4s;
+    color:#fff;
+}
+
+.booking-card:hover{
+    transform:translateY(-10px);
+}
+
+.booking-info p{
+    color:#fff;
+    line-height:1.8;
+}
+
+/* ===================================
+   EMPTY STATES
+=================================== */
+
+.empty-card,
+.empty-booking-card{
+    background:rgba(255,255,255,.1);
+    border-radius:28px;
+    backdrop-filter:blur(16px);
+    padding:50px;
+    color:#fff;
+}
+
+/* ===================================
+   FORMS
+=================================== */
+
+input,
+textarea,
+select{
+    color:#fff !important;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#e5e7eb !important;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+footer{
+    background:rgba(15,23,42,.7);
+    backdrop-filter:blur(14px);
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+footer p{
+    margin:0;
+    color:#fff;
+}
+
+/* ===================================
+   ANIMATIONS
+=================================== */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:992px){
+
+    .hero-glass h1{
+        font-size:3rem;
+    }
+
+    .details-card .card-body{
+        padding:35px !important;
+    }
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        padding:15px 20px;
+    }
+
+    .hero{
+        min-height:80vh;
+    }
+
+    .hero-glass{
+        padding:40px 25px;
+    }
+
+    .hero-glass h1{
+        font-size:2.4rem;
+    }
+
+    .hero-glass p{
+        font-size:1rem;
+    }
+
+    .event-card img,
+    .feature-card img{
+        height:220px;
+    }
+
+    .dashboard-icon{
+        font-size:3rem;
+    }
+
+    .auth-card,
+    .add-event-card{
+        padding:30px !important;
+    }
+}
+
+@media(max-width:500px){
+
+    .hero-glass h1{
+        font-size:2rem;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+    .navbar-brand{
+        font-size:1.6rem !important;
+    }
+
+    .event-card .card-body,
+    .feature-card .card-body{
+        padding:22px;
+    }
+}

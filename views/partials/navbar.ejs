@@ -1,0 +1,77 @@
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+
+    <!-- LOGO -->
+    <a class="navbar-brand logo" href="/">Eventora</a>
+
+    <!-- MOBILE TOGGLE -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- NAVBAR CONTENT -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <!-- LEFT SIDE LINKS -->
+      <ul class="navbar-nav me-auto align-items-center gap-2">
+
+        <li class="nav-item">
+          <a class="nav-link" href="/">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/events">Events</a>
+        </li>
+
+        <% if(user){ %>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/add-event">Add Event</a>
+        </li>
+
+        <% } %>
+
+      </ul>
+
+      <!-- RIGHT SIDE -->
+      <ul class="navbar-nav align-items-center gap-3">
+
+        <% if(user){ %>
+
+        <!-- WELCOME USER -->
+        <li class="nav-item">
+          <span class="welcome-text">
+            👋 Welcome, <strong><%= user.name %></strong>
+          </span>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn nav-btn logout-btn" href="/logout">
+            Logout
+          </a>
+        </li>
+
+        <% } else { %>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/login">Login</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn nav-btn" href="/register">
+            Register
+          </a>
+        </li>
+
+        <% } %>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Eventora</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <%- include("partials/navbar") %>
+
+    <!-- LOGIN SECTION -->
+
+    <section class="auth-container container-fluid">
+
+        <div class="row justify-content-center align-items-center w-100">
+
+            <div class="col-lg-4 col-md-6 col-sm-10">
+
+                <div class="auth-card">
+
+                    <h1 class="text-center fw-bold mb-4">
+                        Welcome Back 👋
+                    </h1>
+
+                    <form action="/login" method="POST">
+
+                        <!-- EMAIL -->
+
+                        <div class="mb-3">
+
+                            <input
+                                type="email"
+                                name="email"
+                                class="form-control custom-input"
+                                placeholder="Enter Email"
+                                required
+                            >
+
+                        </div>
+
+                        <!-- PASSWORD -->
+
+                        <div class="mb-3">
+
+                            <input
+                                type="password"
+                                name="password"
+                                class="form-control custom-input"
+                                placeholder="Enter Password"
+                                required
+                            >
+
+                        </div>
+
+                        <!-- BUTTON -->
+
+                        <div class="d-grid">
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary custom-btn"
+                            >
+                                Login
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <!-- REGISTER LINK -->
+
+                    <p class="auth-text text-center mt-4">
+
+                        Don't have an account?
+
+                        <a href="/register">
+                            Register
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <%- include("partials/footer") %>
+
+    <!-- Bootstrap JS -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
